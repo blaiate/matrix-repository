@@ -19,13 +19,13 @@ def load_function(relative_path, function_name, module_name):
     return getattr(module, function_name)
 
 
-lu_solve = load_function(Path("DIrect Methods") / "LU_Method.py", "lu_solve", "lu_method_impl")
+lu_solve = load_function(Path("Direct Methods") / "LU_Method.py", "lu_solve", "lu_method_impl")
 cholesky_solve = load_function(
-    Path("DIrect Methods") / "Cholesky_Method.py",
+    Path("Direct Methods") / "Cholesky_Method.py",
     "cholesky_solve",
     "cholesky_method_impl",
 )
-qr_solve = load_function(Path("DIrect Methods") / "QR_Method.py", "qr_solve", "qr_method_impl")
+qr_solve = load_function(Path("Direct Methods") / "QR_Method.py", "qr_solve", "qr_method_impl")
 jacobi = load_function(
     Path("Iterative Methods") / "Jacobi_Iteration.py",
     "jacobi",
